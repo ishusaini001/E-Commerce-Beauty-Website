@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ecommerce Website</title>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/Blog.css">
+
+
+</head>
+
+<body>
+    <div class="container-fluid p-0">
+        <section>
+    <div class="Top-header" style="
+    background-color: #073e0c;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2),
+      0 6px 20px 0 rgba(0, 0, 0, 0.19); padding: 20px;
+  ">
+     
+        <div class="header d-flex">
+          <header class="offcanvas-menu">
+            <input type="checkbox" id="toogle-menu" />
+
+            <label for="toogle-menu" class="toogle-open"><span></span></label>
+
+            <nav>
+              <div>
+            
+                <label for="toogle-menu" class="toogle-close">
+                  <span></span>
+                </label>
+              </div>
+              <ul class="offcanvas-section">
+
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./shop.html">Shop All</a></li>
+                <li><a href="./About.html">About Us</a></li>
+                <li><a href="./service.html">Service</a></li>
+                <li><a href="./Blog.html">Blog</a></li>
+                <li><a href="./Contact_us.html">Contact Us</a></li>
+              </ul>
+
+            </nav>
+
+          </header>
+          <div class="logo">
+            <img class="img-fluid" src="./images/logo.png" alt=""  height="40px"/>
+          </div>
+            <div class="Navbar">
+          <ul class="navbar">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./shop.html">Shop All</a></li>
+            <li><a href="./About.html">About Us</a></li>
+            <li><a href="./service.html">Service</a></li>
+            <li><a href="./Blog.html">Blog</a></li>
+            <li><a href="./Contact_us.html">Contact Us</a></li>
+          </ul>
+        </div>
+          <div class="icons--">
+            <div class="header-icon d-flex">
+              <!-- <div class="search-bar-container active">
+                <img src="https://cdn4.iconfinder.com/data/icons/evil-icons-user-interface/64/magnifier-512.png"
+                  alt="magnifier" class="magnifier" />
+                <input type="text" class="input" placeholder="Search ..." />
+                <img src="https://cdn1.iconfinder.com/data/icons/google-s-logo/150/Google_Icons-25-512.png"
+                  alt="mic-icon" class="mic-icon" />
+              </div> -->
+              <div class="icon">
+                <i class="fa-solid  fa-search" aria-hidden="true"></i>
+                <i class="fa-solid fa-user"></i>
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+            </div>
+          </div>
+          <div class="top-header-detail">
+            <div class="header-dropdown d-flex">
+              <div class="dropdown" tab-index="0">
+                <button id="dropdown-btn"></button>
+                <ul class="dropdown-content" id="dropdown-content"></ul>
+              </div>
+              <div class="country-dropdown" tabindex="0">
+                <button class="country-dropdown-btn1">
+                  <img src="" alt="Country Flag" class="selected-flag" />
+                  <span class="selected-country">Select Country</span>
+                  <span class="dropdown-arrow"></span>
+                </button>
+                <ul class="country-dropdown-content1" id="country-dropdown-content1"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      
+      </div>
+            <div class="blog-hero-image">
+                <div class="blog-hero-text">
+                    <h1>Our Blogs</h1>
+                </div>
+        
+            </div>
+            <div class="our-blogs">
+                <div class="container mt-5">
+                    <div class="row justify-content-center ">
+                        <div class="col-md-4 col-12">
+                            <img class="img-fluid" src="./images/img-11.png" alt="">
+                            <h6>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</h6>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eius dignissimos dolore vero porro
+                                vitae.</p>
+                            <div class="blog-button-wrapper">
+                                <div class="button-wrapper">
+                                    <a href="#">Read More</a><i class="fas fa-arrow-right arrow-icon"
+                                        style=" color: #073e0c;"></i>
+                                    <div class="button-bg"></div>
+                                </div>
+                                <p class="blog-grid-item-date">March 7, 2025</p>
+                            </div>
+        
+                        </div>
+                        <div class="col-md-4 col-12">
+                            <img class="img-fluid" src="./images/img-13.png" alt="">
+                            <h6>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</h6>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eius dignissimos dolore vero porro
+                                vitae.</p>
+                            <div class="blog-button-wrapper">
+                                <div class="button-wrapper">
+                                    <a href="#">Read More</a><i class="fas fa-arrow-right arrow-icon"
+                                        style=" color: #073e0c;"></i>
+                                    <div class="button-bg"></div>
+                                </div>
+                                <p class="blog-grid-item-date">March 7, 2025</p>
+                            </div>
+        
+                        </div>
+                        <div class="col-md-4 col-12">
+                            <img class="img-fluid" src="./images/img-12.png" alt="">
+                            <h6>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</h6>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eius dignissimos dolore vero porro
+                                vitae.</p>
+                            <div class="blog-button-wrapper">
+                                <div class="button-wrapper">
+                                    <a href="#">Read More</a><i class="fas fa-arrow-right arrow-icon"
+                                        style="color:#073e0c;"></i>
+                                    <div class="button-bg"></div>
+                                </div>
+                                <p class="blog-grid-item-date">March 7, 2025</p>
+                            </div>
+        
+                        </div>
+        
+                    </div>
+                </div>
+            </div>
+            <div class="our-blogs">
+                <div class="container mt-5">
+                    <div class="row justify-content-center ">
+                        <div class="col-md-4 col-12">
+                            <img class="img-fluid" src="./images/img-11.png" alt="">
+                            <h6>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</h6>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eius dignissimos dolore vero porro
+                                vitae.</p>
+                            <div class="blog-button-wrapper">
+                                <div class="button-wrapper">
+                                    <a href="#">Read More</a><i class="fas fa-arrow-right arrow-icon"
+                                        style=" color: #073e0c;"></i>
+                                    <div class="button-bg"></div>
+                                </div>
+                                <p class="blog-grid-item-date">March 7, 2025</p>
+                            </div>
+        
+                        </div>
+                        <div class="col-md-4 col-12">
+                            <img class="img-fluid" src="./images/img-13.png" alt="">
+                            <h6>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</h6>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eius dignissimos dolore vero porro
+                                vitae.</p>
+                            <div class="blog-button-wrapper">
+                                <div class="button-wrapper">
+                                    <a href="#">Read More</a><i class="fas fa-arrow-right arrow-icon"
+                                        style=" color: #073e0c;"></i>
+                                    <div class="button-bg"></div>
+                                </div>
+                                <p class="blog-grid-item-date">March 7, 2025</p>
+                            </div>
+        
+                        </div>
+                        <div class="col-md-4 col-12">
+                            <img class="img-fluid" src="./images/img-12.png" alt="">
+                            <h6>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</h6>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eius dignissimos dolore vero porro
+                                vitae.</p>
+                            <div class="blog-button-wrapper">
+                                <div class="button-wrapper">
+                                    <a href="#">Read More</a><i class="fas fa-arrow-right arrow-icon"
+                                        style="color:#073e0c;"></i>
+                                    <div class="button-bg"></div>
+                                </div>
+                                <p class="blog-grid-item-date">March 7, 2025</p>
+                            </div>
+        
+                        </div>
+        
+                    </div>
+                </div>
+            </div>
+            <div class="about-product-2 text-center mt-5" style="   color: #073e0c; overflow: hidden;">
+                <div class="about-beauty">
+                    <div class="row ">
+                        <div class="col-md-6 col-12 mt-5">
+        
+                            <section class="news-letter" id="News-letter" style="margin-top: 17%;">
+                                <div class="news ">
+                                    <div class="container">
+                                        <h1>Subscribe and get 10% OFF</h1>
+                                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore, hic. Ipsa atque consequuntur voluptatum cupiditate, sunt adipisci vero dolor quam dolorum nam vel. Soluta, quos sit ad dolor deleniti nisi!</p>
+                                        <form action="">
+                                            <input type="email" maxlength="50" required placeholder="Enter your email address">
+                                            <button class="bt">Subscribe</button>
+        
+                                        </form>
+                                    </div>
+                                </div>
+        
+                            </section>
+                        </div>
+                        <div class="col-md-6 col-12">
+                            <img src="./images/img-12.png" class="img-fluid" alt="..." width="500px"  style="border-radius: 50%; padding: 15px;"/>
+                        </div>
+                    </div>
+                </div>
+            </div>
+           <footer class="footer">
+  <div class="footer-container">
+    <div class="row m-0">
+      <div class="footer-col">
+        <h4>company</h4>
+        <ul style="padding-left:0;">
+          <li><a href="#">about us</a></li>
+          <li><a href="#">our services</a></li>
+          <li><a href="#">privacy policy</a></li>
+          <li><a href="#">affiliate program</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>get help</h4>
+        <ul style="padding-left:0;">
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">shipping</a></li>
+          <li><a href="#">returns</a></li>
+          <li><a href="#">order status</a></li>
+          <li><a href="#">payment options</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>shop by category</h4>
+        <ul style="padding-left:0;">
+          <li><a href="#">skincare</a></li>
+          <li><a href="#">haircare</a></li>
+          <li><a href="#">makeup</a></li>
+          <li><a href="#">fragrances</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>follow us</h4>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+        </section>
+    </div>
+
+    <script src="./js/style.js"></script>
+</body>
+
+</html>

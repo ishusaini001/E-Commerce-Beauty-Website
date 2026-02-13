@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ecommerce Website</title>
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/shop.css">
+  <link rel="stylesheet" href="./css/About.css" />
+
+</head>
+
+<body>
+  <div class="container-fluid p-0">
+    <section>
+          <div class="Top-header" style="
+    background-color: #073e0c;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2),
+      0 6px 20px 0 rgba(0, 0, 0, 0.19); padding: 20px;
+  ">
+        <div class="header d-flex">
+          <header class="offcanvas-menu">
+            <input type="checkbox" id="toogle-menu" />
+
+            <label for="toogle-menu" class="toogle-open"><span></span></label>
+
+            <nav>
+              <div>
+            
+                <label for="toogle-menu" class="toogle-close">
+                  <span></span>
+                </label>
+              </div>
+              <ul class="offcanvas-section">
+
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./shop.html">Shop All</a></li>
+                <li><a href="./About.html">About Us</a></li>
+                <li><a href="./service.html">Service</a></li>
+                <li><a href="./Blog.html">Blog</a></li>
+                <li><a href="./Contact_us.html">Contact Us</a></li>
+              </ul>
+
+            </nav>
+
+          </header>
+          <div class="logo">
+            <img class="img-fluid" src="./images/logo.png" alt=""  height="40px"/>
+          </div>
+            <div class="Navbar">
+          <ul class="navbar">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./shop.html">Shop All</a></li>
+            <li><a href="./About.html">About Us</a></li>
+            <li><a href="./service.html">Service</a></li>
+            <li><a href="./Blog.html">Blog</a></li>
+            <li><a href="./Contact_us.html">Contact Us</a></li>
+          </ul>
+        </div>
+          <div class="icons--">
+            <div class="header-icon d-flex">
+              <!-- <div class="search-bar-container active">
+                <img src="https://cdn4.iconfinder.com/data/icons/evil-icons-user-interface/64/magnifier-512.png"
+                  alt="magnifier" class="magnifier" />
+                <input type="text" class="input" placeholder="Search ..." />
+                <img src="https://cdn1.iconfinder.com/data/icons/google-s-logo/150/Google_Icons-25-512.png"
+                  alt="mic-icon" class="mic-icon" />
+              </div> -->
+              <div class="icon">
+                <i class="fa-solid  fa-search" aria-hidden="true"></i>
+                <i class="fa-solid fa-user"></i>
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+            </div>
+          </div>
+          <div class="top-header-detail">
+            <div class="header-dropdown d-flex">
+              <div class="dropdown" tab-index="0">
+                <button id="dropdown-btn"></button>
+                <ul class="dropdown-content" id="dropdown-content"></ul>
+              </div>
+              <div class="country-dropdown" tabindex="0">
+                <button class="country-dropdown-btn1">
+                  <img src="" alt="Country Flag" class="selected-flag" />
+                  <span class="selected-country">Select Country</span>
+                  <span class="dropdown-arrow"></span>
+                </button>
+                <ul class="country-dropdown-content1" id="country-dropdown-content1"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      
+      </div>
+
+      <div class="overlay " data-overlay></div>
+     
+      <header>
+        <div class="header-top">
+
+        </div>
+
+        <div class="header-main">
+          <div class="container"><div class="header-search-container">
+
+                <input type="search" name="search" class="search-field" placeholder="Enter your product name">
+
+                <button class="search-btn">
+                  <ion-icon name="search-outline"></ion-icon>
+                </button>
+              </div>
+       
+            <div class="header-user-actions">
+              <button class="action-btn">
+                <ion-icon name="person-outline"></ion-icon>
+              </button>
+
+              <button class="action-btn">
+                <ion-icon name="heart-outline"></ion-icon>
+                <span class="count">0</span>
+              </button>
+
+              <button class="action-btn">
+                <ion-icon name="bag-handle-outline"></ion-icon>
+                <span class="count">0</span>
+              </button>
+            </div>
+
+          </div>
+        </div>
+<nav class="desktop-navigation-menu">
+  <div class="container">
+    <div class="menu-row">
+      <ul class="desktop-menu-category-list">
+        <li class="menu-category">
+          <a href="./index.html" class="menu-title">Home</a>
+        </li>
+
+        <li class="menu-category">
+          <a href="#" class="menu-title">Categories</a>
+
+          <div class="dropdown-panel">
+            <ul class="dropdown-panel-list">
+              <li class="menu-title"><a href="#">Perfumes</a></li>
+              <li class="panel-list-item"><a href="#">Eau De Parfum</a></li>
+              <li class="panel-list-item"><a href="#">Eau De Toilette</a></li>
+              <li class="panel-list-item"><a href="#">Body Mist</a></li>
+              <li class="panel-list-item"><a href="#">Attars</a></li>
+              <li class="panel-list-item"><a href="#">Gift Sets</a></li>
+              <li class="panel-list-item">
+                <img src="./images/1.png" alt="Perfumes Collection" width="250" height="119">
+              </li>
+            </ul>
+
+            <ul class="dropdown-panel-list">
+              <li class="menu-title"><a href="#">Skincare</a></li>
+              <li class="panel-list-item"><a href="#">Face Cleanser</a></li>
+              <li class="panel-list-item"><a href="#">Face Serum</a></li>
+              <li class="panel-list-item"><a href="#">Moisturizer</a></li>
+              <li class="panel-list-item"><a href="#">Sunscreen</a></li>
+              <li class="panel-list-item"><a href="#">Face Masks</a></li>
+              <li class="panel-list-item">
+                <img src="./images/2.png" alt="Skincare Products" width="250" height="119">
+              </li>
+            </ul>
+
+            <ul class="dropdown-panel-list">
+              <li class="menu-title"><a href="#">Body Care</a></li>
+              <li class="panel-list-item"><a href="#">Body Lotion</a></li>
+              <li class="panel-list-item"><a href="#">Body Wash</a></li>
+              <li class="panel-list-item"><a href="#">Body Scrub</a></li>
+              <li class="panel-list-item"><a href="#">Hand Cream</a></li>
+              <li class="panel-list-item"><a href="#">Body Oil</a></li>
+              <li class="panel-list-item">
+                <img src="./images/3.png" alt="Body Care Products" width="250" height="119">
+              </li>
+            </ul>
+
+            <ul class="dropdown-panel-list">
+              <li class="menu-title"><a href="#">Hair Care</a></li>
+              <li class="panel-list-item"><a href="#">Shampoo</a></li>
+              <li class="panel-list-item"><a href="#">Conditioner</a></li>
+              <li class="panel-list-item"><a href="#">Hair Oil</a></li>
+              <li class="panel-list-item"><a href="#">Hair Mask</a></li>
+              <li class="panel-list-item"><a href="#">Hair Serum</a></li>
+              <li class="panel-list-item">
+                <img src="./images/4.png" alt="Hair Care Products" width="250" height="119">
+              </li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="menu-category">
+          <a href="#" class="menu-title">Perfumes</a>
+
+          <ul class="dropdown-list">
+            <li class="dropdown-item"><a href="#">Men's Perfume</a></li>
+            <li class="dropdown-item"><a href="#">Women's Perfume</a></li>
+            <li class="dropdown-item"><a href="#">Unisex Perfume</a></li>
+            <li class="dropdown-item"><a href="#">Travel Size</a></li>
+          </ul>
+        </li>
+
+        <li class="menu-category">
+          <a href="#" class="menu-title">Skincare</a>
+
+          <ul class="dropdown-list">
+            <li class="dropdown-item"><a href="#">Cleansers</a></li>
+            <li class="dropdown-item"><a href="#">Toners</a></li>
+            <li class="dropdown-item"><a href="#">Serums</a></li>
+            <li class="dropdown-item"><a href="#">Moisturizers</a></li>
+          </ul>
+        </li>
+
+        <li class="menu-category">
+          <a href="#" class="menu-title">Body Care</a>
+
+          <ul class="dropdown-list">
+            <li class="dropdown-item"><a href="#">Body Lotions</a></li>
+            <li class="dropdown-item"><a href="#">Body Wash</a></li>
+            <li class="dropdown-item"><a href="#">Body Scrubs</a></li>
+            <li class="dropdown-item"><a href="#">Bath Products</a></li>
+          </ul>
+        </li>
+
+        <li class="menu-category">
+          <a href="#" class="menu-title">Hair Care</a>
+
+          <ul class="dropdown-list">
+            <li class="dropdown-item"><a href="#">Shampoos</a></li>
+            <li class="dropdown-item"><a href="#">Conditioners</a></li>
+            <li class="dropdown-item"><a href="#">Hair Oils</a></li>
+            <li class="dropdown-item"><a href="#">Hair Treatments</a></li>
+          </ul>
+        </li>
+
+        <li class="menu-category">
+          <a href="./Blog.html" class="menu-title">Blog</a>
+        </li>
+
+        <li class="menu-category">
+          <a href="#" class="menu-title">Hot Offers</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+        <div class="mobile-bottom-navigation">
+          <button class="action-btn" data-mobile-menu-open-btn>
+            <ion-icon name="menu-outline"></ion-icon>
+          </button>
+
+          <button class="action-btn">
+            <ion-icon name="bag-handle-outline"></ion-icon>
+            <span class="count">0</span>
+          </button>
+
+          <button class="action-btn">
+            <ion-icon name="home-outline"></ion-icon>
+          </button>
+
+          <button class="action-btn">
+            <ion-icon name="heart-outline"></ion-icon>
+            <span class="count">0</span>
+          </button>
+
+          <button class="action-btn" data-mobile-menu-open-btn>
+            <ion-icon name="grid-outline"></ion-icon>
+          </button>
+        </div>
+
+        <nav class="mobile-navigation-menu has-scrollbar " data-mobile-menu>
+          <div class="menu-top">
+            <h2 class="menu-title">Menu</h2>
+
+            <button class="menu-close-btn" data-mobile-menu-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+          </div>
+
+          <ul class="mobile-menu-category-list">
+            <li class="menu-category"><a href="#" class="menu-title">Home</a></li>
+
+            <li class="menu-category">
+              <button class="accordion-menu" data-accordion-btn>
+                <p class="menu-title">Men's</p>
+
+                <div>
+                  <ion-icon name="add-outline" class="add-icon"></ion-icon>
+                  <ion-icon name="remove-outline" class="remove-icon"></ion-icon>
+                </div>
+              </button>
+
+              <ul class="submenu-category-list " data-accordion>
+                <li class="submenu-category"><a href="#" class="submenu-title">Shirt</a></li>
+                <li class="submenu-category"><a href="#" class="submenu-title">Short & Jeans</a></li>
+                <li class="submenu-category"><a href="#" class="submenu-title">Safety Shoes</a></li>
+                <li class="submenu-category"><a href="#" class="submenu-title">Wallet</a></li>
+              </ul>
+            </li>
+
+            <li class="menu-category">
+              <button class="accordion-menu" data-accordion-btn>
+                <p class="menu-title">Women's</p>
+
+                <div>
+                  <ion-icon name="add-outline" class="add-icon"></ion-icon>
+                  <ion-icon name="remove-outline" class="remove-icon"></ion-icon>
+                </div>
+              </button>
+
+              <ul class="submenu-category-list" data-accordion>
+                <li class="submenu-category"><a href="#" class="submenu-title">Product</a></li>
+                <li class="submenu-category"><a href="#" class="submenu-title">Earrings</a></li>
+                <li class="submenu-category"><a href="#" class="submenu-title">Necklace</a></li>
+                <li class="submenu-category"><a href="#" class="submenu-title">Makeup Kit</a></li>
+              </ul>
+            </li>
+
+            <li class="menu-category">
+              <button class="accordion-menu" data-accordion-btn>
+                <p class="menu-title">jewellery</p>
+
+                <div>
+                  <ion-icon name="add-outline" class="add-icon"></ion-icon>
+                  <ion-icon name="remove-outline" class="remove-icon"></ion-icon>
+                </div>
+              </button>
+
+              <ul class="submenu-category-list" data-accordion>
+                <li class="submenu-category"><a href="#" class="submenu-title">Earrings</a></li>
+                <li class="submenu-category"><a href="#" class="submenu-title">Couple Rings</a></li>
+                <li class="submenu-category"><a href="#" class="submenu-title">Necklace</a></li>
+                <li class="submenu-category"><a href="#" class="submenu-title">Bracelets</a></li>
+              </ul>
+            </li>
+
+            <li class="menu-category">
+              <button class="accordion-menu" data-accordion-btn>
+                <p class="menu-title">Perfume</p>
+
+                <div>
+                  <ion-icon name="add-outline" class="add-icon"></ion-icon>
+                  <ion-icon name="remove-outline" class="remove-icon"></ion-icon>
+                </div>
+              </button>
+
+              <ul class="submenu-category-list" data-accordion>
+                <li class="submenu-category"><a href="#" class="submenu-title">Clothes Perfume</a></li>
+                <li class="submenu-category"><a href="#" class="submenu-title">Deodorant</a></li>
+                <li class="submenu-category"><a href="#" class="submenu-title">Flower Fragrance</a></li>
+                <li class="submenu-category"><a href="#" class="submenu-title">Air Freshener</a></li>
+              </ul>
+            </li>
+
+            <li class="menu-category"><a href="#" class="menu-title">Blog</a></li>
+
+            <li class="menu-category"><a href="#" class="menu-title">Hot Offers</a></li>
+          </ul>
+
+          <div class="menu-bottom">
+            <ul class="menu-category-list">
+              <li class="menu-category">
+                <button class="accordion-menu " data-accordion-btn>
+                  <p class="menu-title">Language</p>
+                  <ion-icon name="caret-back-outline" class="caret-back"></ion-icon>
+                </button>
+
+                <ul class="submenu-category-list " data-accordion>
+                  <li class="submenu-category"><a href="#" class="submenu-title">English</a></li>
+                  <li class="submenu-category"><a href="#" class="submenu-title">Espa&ntilde;ol</a></li>
+                  <li class="submenu-category"><a href="#" class="submenu-title">French</a></li>
+                </ul>
+              </li>
+
+              <li class="menu-category">
+                <button class="accordion-menu" data-accordion-btn>
+                  <p class="menu-title">Currency</p>
+                  <ion-icon name="caret-back-outline" class="caret-back"></ion-icon>
+                </button>
+
+                <ul class="submenu-category-list" data-accordion>
+                  <li class="submenu-category"><a href="#" class="submenu-title">USD &dollar;</a></li>
+                  <li class="submenu-category"><a href="#" class="submenu-title">EUR &euro;</a></li>
+                </ul>
+              </li>
+            </ul>
+
+            <ul class="menu-social-container">
+              <li><a href="#" class="social-link">
+                  <ion-icon name="logo-facebook"></ion-icon>
+                </a></li>
+              <li><a href="#" class="social-link">
+                  <ion-icon name="logo-twitter"></ion-icon>
+                </a></li>
+              <li><a href="#" class="social-link">
+                  <ion-icon name="logo-instagram"></ion-icon>
+                </a></li>
+              <li><a href="#" class="social-link">
+                  <ion-icon name="logo-linkedin"></ion-icon>
+                </a></li>
+            </ul>
+          </div>
+        </nav>
+      </header>
+      
+   <div class="hero-image">
+        <div class="hero-text">
+          <h1>About Product</h1>
+        </div>
+      </div>
+
+      <div class="container mt-5">
+        <div class="about-product">
+          <div class="row">
+            <div class="col-md-6 col-12">
+              <img class="img-fluid" src="./images/img-12.png" alt="Product" />
+            </div>
+            <div class="col-md-6 col-12">
+              <div class="product-detail-4">
+                <h2>
+                  Why our products come without<br />
+                  The clutter of extra packaging
+                </h2>
+                <p>
+                  In 2022, we relaunched our brand with a renewed commitment to
+                  the pressing issues of sustainability and environmental
+                  responsibility. In today's world, climate change and
+                  environmental health need us to make more conscious decisions as
+                  a brand that aligns with our values.
+                </p>
+                <button type="button" class="btn-2">Learn More</button>
+              </div>
+              
+              <div class="testimonial-slider">
+                <div id="testimonialCarousel" class="carousel slide" data-bs-ride="false">
+                  <div class="carousel-inner">
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                      <div class="row">
+                        <div class="col-md-6 col-12">
+                          <div class="card">
+                            <div class="img-wrapper">
+                              <img src="https://codingyaar.com/wp-content/uploads/headshot-1-scaled.jpg" alt="Testimonial 1" />
+                            </div>
+                            <div class="card-body">
+                              <h5 class="card-title">Customer Review 1</h5>
+                              <p class="card-text">
+                                Absolutely love these products! The quality is exceptional and the sustainable packaging makes me feel good about my purchase.
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-md-6 col-12 d-none d-md-block">
+                          <div class="card">
+                            <div class="img-wrapper">
+                              <img src="https://codingyaar.com/wp-content/uploads/headshot-2-scaled.jpg" alt="Testimonial 2" />
+                            </div>
+                            <div class="card-body">
+                              <h5 class="card-title">Customer Review 2</h5>
+                              <p class="card-text">
+                                Best skincare products I've ever used. My skin has never looked better and I appreciate the eco-friendly approach.
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                      <div class="row">
+                        <div class="col-md-6 col-12">
+                          <div class="card">
+                            <div class="img-wrapper">
+                              <img src="https://codingyaar.com/wp-content/uploads/headshot-3-scaled.jpg" alt="Testimonial 3" />
+                            </div>
+                            <div class="card-body">
+                              <h5 class="card-title">Customer Review 3</h5>
+                              <p class="card-text">
+                                Great value for money and the results speak for themselves. Highly recommend to anyone looking for quality products.
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-md-6 col-12 d-none d-md-block">
+                          <div class="card">
+                            <div class="img-wrapper">
+                              <img src="https://codingyaar.com/wp-content/uploads/headshot-4-scaled.jpg" alt="Testimonial 4" />
+                            </div>
+                            <div class="card-body">
+                              <h5 class="card-title">Customer Review 4</h5>
+                              <p class="card-text">
+                                Amazing products that actually deliver results. I've recommended them to all my friends and family.
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <!-- Slide 3 -->
+                    <div class="carousel-item">
+                      <div class="row">
+                        <div class="col-md-6 col-12">
+                          <div class="card">
+                            <div class="img-wrapper">
+                              <img src="https://codingyaar.com/wp-content/uploads/headshot-5-scaled.jpg" alt="Testimonial 5" />
+                            </div>
+                            <div class="card-body">
+                              <h5 class="card-title">Customer Review 5</h5>
+                              <p class="card-text">
+                                The best investment I've made in my skincare routine. Visible results in just a few weeks!
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-md-6 col-12 d-none d-md-block">
+                          <div class="card">
+                            <div class="img-wrapper">
+                              <img src="https://codingyaar.com/wp-content/uploads/headshot-6-scaled.jpg" alt="Testimonial 6" />
+                            </div>
+                            <div class="card-body">
+                              <h5 class="card-title">Customer Review 6</h5>
+                              <p class="card-text">
+                                Love the natural ingredients and eco-friendly approach. Finally found products that work for my sensitive skin.
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                  </button>
+                  <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-product-1">
+          <div class="row">
+            <div class="col-12 col-md-4 images">
+              <img src="./images/logo1.png" class="img-fluid" alt="Feature 1" />
+              <div class="content">
+                <h2>Natural Ingredients</h2>
+                <p>All our products are made with 100% natural and organic ingredients.</p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4 images">
+              <img src="./images/logo1.png" class="img-fluid" alt="Feature 2" />
+              <div class="content">
+                <h2>Eco-Friendly</h2>
+                <p>Sustainable packaging and environmentally conscious production methods.</p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4 images">
+              <img src="./images/logo1.png" class="img-fluid" alt="Feature 3" />
+              <div class="content">
+                <h2>Cruelty Free</h2>
+                <p>Never tested on animals. We believe in ethical beauty products.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-product-2">
+        <div class="about-beauty">
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-md-6 col-12">
+                <div class="content-wrapper">
+                  <h1>Beauty has no number!</h1>
+                  <p>We believe that beauty comes in all shapes, sizes, and forms. Our products are designed to enhance your natural beauty and make you feel confident in your own skin. Every person is unique and beautiful in their own way.</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-12">
+                <img src="./images/beauty-img.png" class="img-fluid" alt="Beauty Image" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    <footer class="footer">
+  <div class="footer-container">
+    <div class="row m-0">
+      <div class="footer-col">
+        <h4>company</h4>
+        <ul style="padding-left:0;">
+          <li><a href="#">about us</a></li>
+          <li><a href="#">our services</a></li>
+          <li><a href="#">privacy policy</a></li>
+          <li><a href="#">affiliate program</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>get help</h4>
+        <ul style="padding-left:0;">
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">shipping</a></li>
+          <li><a href="#">returns</a></li>
+          <li><a href="#">order status</a></li>
+          <li><a href="#">payment options</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>shop by category</h4>
+        <ul style="padding-left:0;">
+          <li><a href="#">skincare</a></li>
+          <li><a href="#">haircare</a></li>
+          <li><a href="#">makeup</a></li>
+          <li><a href="#">fragrances</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>follow us</h4>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+    </section>
+  </div>
+
+  <script src="./js/About.js"></script>
+  <script src="./js/style.js"></script>
+</body>
+
+</html>
